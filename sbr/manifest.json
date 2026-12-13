@@ -1,6 +1,6 @@
 {
   "format": "Batwing-FCC-SBR-Manifest-v1",
-  "generatedAt": "2026-12-12T13:51:00.427230+00:00",
+  "generatedAt": "2026-12-13T13:54:13.843280+00:00",
   "source": "https://services.arcgis.com/YnOQrIGdN9JGtBh4/arcgis/rest/services/Signal_Booster_Regiatrations/FeatureServer/0",
   "file": "records.json",
   "records": 18541,
@@ -10,5 +10,5 @@
     "2026-12-11"
   ],
   "bytes": 5973753,
-  "sha256": "0b7183b92a1856e829a273e2e8233aa5373df54552796aa9018292c1b8ef48c6"
+  "sha256": "31bdf7170c2a0434bff182e63b3c72f7fbc43b7111217593b367dd817428ad46"
 }
